@@ -35,4 +35,32 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kanojiaatharva/LeetCode/tree/master/1201-ugly-number-iii) |
+## Array
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Hash Table
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
