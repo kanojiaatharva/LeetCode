@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2076-process-restricted-friend-requests](https://github.com/kanojiaatharva/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Sorting
 |  |
 | ------- |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanojiaatharva/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/kanojiaatharva/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
