@@ -5,6 +5,8 @@ class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
 
         int totalGroups = m;
+        int index = 0;
+        int[] result = new int[n];        
 
         for (int i = 0; i < n; i++) {
             if (group[i] == -1) {
@@ -56,8 +58,7 @@ class Solution {
             groupedItems.get(group[item]).add(item);
         }
 
-        int[] result = new int[n];
-        int index = 0;
+        
 
         for (int g : sortedGroups) {
             for (int item : groupedItems.get(g)) {
@@ -71,14 +72,13 @@ class Solution {
     private List<Integer> topoSort(List<List<Integer>> graph, int[] indegree) {
 
         Queue<Integer> queue = new LinkedList<>();
+        List<Integer> result = new ArrayList<>();
 
         for (int i = 0; i < indegree.length; i++) {
             if (indegree[i] == 0) {
                 queue.offer(i);
             }
-        }
-
-        List<Integer> result = new ArrayList<>();
+        }        
 
         while (!queue.isEmpty()) {
             int curr = queue.poll();
