@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kanojiaatharva/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0061-rotate-list](https://github.com/kanojiaatharva/LeetCode/tree/master/0061-rotate-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kanojiaatharva/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
@@ -156,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/kanojiaatharva/LeetCode/tree/master/2256-minimum-average-difference) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/kanojiaatharva/LeetCode/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
