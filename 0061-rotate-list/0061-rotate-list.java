@@ -21,7 +21,7 @@ class Solution {
 
         while (tail.next != null) {
             tail = tail.next;
-            length++;
+            length = length + 1;
         }
 
         k %= length;
@@ -40,7 +40,7 @@ class Solution {
         }
 
         ListNode newHead = newTail.next;
-        
+
 
         newTail.next = null;
 
