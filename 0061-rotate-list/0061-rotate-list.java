@@ -9,39 +9,23 @@
  * }
  */
 class Solution {
-    public ListNode rotateRight(ListNode head, int k) {
-        if (head == null || head.next == null || k == 0) {
-            return head;
-        }
+    public ListNode rotateRight(ListNode head, int n) {
+    if (head==null||head.next==null) return head;
+    ListNode dummy=new ListNode(0);
+    dummy.next=head;
+    ListNode fast=dummy,slow=dummy;
 
-        // Step 1: find length and tail
-        int n = 1;
-        ListNode tail = head;
-        while (tail.next != null) {
-            tail = tail.next;
-            n++;
-        }
-
-        // Step 2: reduce k
-        k = k % n;
-        if (k == 0) {
-            return head;
-        }
-
-        // Step 3: make circular
-        tail.next = head;
-
-        // Step 4: find new tail
-        int steps = n - k;
-        ListNode newTail = head;
-        for (int i = 1; i < steps; i++) {
-            newTail = newTail.next;
-        }
-
-        // Step 5: break
-        ListNode newHead = newTail.next;
-        newTail.next = null;
-
-        return newHead;
-    }
+    int i;
+    for (i=0;fast.next!=null;i++)//Get the total length 
+    	fast=fast.next;
+    
+    for (int j=i-n%i;j>0;j--) //Get the i-n%i th node
+    	slow=slow.next;
+    
+    fast.next=dummy.next; //Do the rotation
+    dummy.next=slow.next;
+    slow.next=null;
+    
+    return dummy.next;
+}
 }
