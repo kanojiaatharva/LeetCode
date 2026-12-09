@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kanojiaatharva/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanojiaatharva/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kanojiaatharva/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kanojiaatharva/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## String
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kanojiaatharva/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/kanojiaatharva/LeetCode/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/kanojiaatharva/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kanojiaatharva/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -79,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kanojiaatharva/LeetCode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanojiaatharva/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
