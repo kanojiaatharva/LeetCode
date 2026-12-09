@@ -42,12 +42,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kanojiaatharva/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kanojiaatharva/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kanojiaatharva/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kanojiaatharva/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
 | ------- |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/kanojiaatharva/LeetCode/tree/master/0038-count-and-say) |
 | [1202-smallest-string-with-swaps](https://github.com/kanojiaatharva/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kanojiaatharva/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kanojiaatharva/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kanojiaatharva/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kanojiaatharva/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
