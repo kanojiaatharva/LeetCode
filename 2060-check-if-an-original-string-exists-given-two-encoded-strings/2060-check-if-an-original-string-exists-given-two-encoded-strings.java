@@ -69,6 +69,7 @@ class Solution {
         }
 
         else {
+            
             if (i < s1.length() && j < s2.length()
                 && Character.isLetter(s1.charAt(i))
                 && Character.isLetter(s2.charAt(j))
