@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/kanojiaatharva/LeetCode/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/kanojiaatharva/LeetCode/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/kanojiaatharva/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kanojiaatharva/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -214,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kanojiaatharva/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kanojiaatharva/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
