@@ -1,4 +1,4 @@
-class Solution {
+class Solution { //DONE VIA MATHS AND TAKING CASES So it gives -> O(1) 
     public int flipLights(int n, int presses) {
         if (presses == 0) {
             return 1;
