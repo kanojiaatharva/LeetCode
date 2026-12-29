@@ -17,10 +17,7 @@ class Solution {
         Arrays.fill(dp, Integer.MIN_VALUE);
         dp[0] = 0;
 
-        for (int mask = 0; mask < totalMasks; mask++) {
-            if (dp[mask] == Integer.MIN_VALUE) {
-               // continue;
-            }
+        for (int mask = 0; mask < totalMasks; mask++) {            
 
             int position = Integer.bitCount(mask) + 1;
 
